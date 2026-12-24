@@ -1,0 +1,152 @@
+id=install-20261224-171803
+done=2026-12-24T17:18:05
+installed timer_was=enabled key=none restart=[재시작 rc=0  시작 기록=없음 svc=activating]
+=== status ===
+now=2026-12-24T17:18:03
+svc=activating/auto-restart result=exit-code exit=1 restarts=1
+up_hours=3.3
+mem_avail=305MB swap_used=249MB
+disk_free=24.1GB
+dnf_timer=masked
+last_auction_file=20261218.jsonl
+config=mock_appkey:있음 mock_secretkey:있음 modified=2026-09-23 16:51
+cron=9줄 hb.sh shutdown order.py order.py order.py order.py snap1528.py export_status.py kw_mailbox.py
+timers:
+  Thu 2026-12-24 17:42:29 KST 24min left Thu 2026-12-24 16:58:01 KST 20min ago ksplice-agent.timer ksplice-agent.service
+  Fri 2026-12-25 00:00:00 KST 6h left Thu 2026-12-24 00:00:01 KST 17h ago logrotate.timer logrotate.service
+  Fri 2026-12-25 00:00:00 KST 6h left Thu 2026-12-24 00:00:01 KST 17h ago mlocate-updatedb.timer mlocate-updatedb.service
+  Fri 2026-12-25 14:15:49 KST 20h left Thu 2026-12-24 14:15:49 KST 3h 2min ago systemd-tmpfiles-clean.timer systemd-tmpfiles-clean.service
+=== token ===
+TOKEN FAIL SystemExit: [stop] token fail 200 인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]
+=== log service ===
+2026-12-24T17:15:02 systemd: Stopped Kiwoom auction collector.
+2026-12-24T17:15:02 systemd: Started Kiwoom auction collector.
+2026-12-24T17:15:03 python3: [stop] token fail 200 인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]
+2026-12-24T17:15:03 systemd: kiwoom.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-24T17:15:03 systemd: kiwoom.service: Failed with result 'exit-code'.
+2026-12-24T17:15:33 systemd: kiwoom.service: Scheduled restart job, restart counter is at 345.
+2026-12-24T17:15:33 systemd: Stopped Kiwoom auction collector.
+2026-12-24T17:15:33 systemd: Started Kiwoom auction collector.
+2026-12-24T17:15:33 python3: [stop] token fail 200 인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]
+2026-12-24T17:15:33 systemd: kiwoom.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-24T17:15:33 systemd: kiwoom.service: Failed with result 'exit-code'.
+2026-12-24T17:16:03 systemd: kiwoom.service: Scheduled restart job, restart counter is at 346.
+2026-12-24T17:16:03 systemd: Stopped Kiwoom auction collector.
+2026-12-24T17:16:03 systemd: Started Kiwoom auction collector.
+2026-12-24T17:16:04 python3: [stop] token fail 200 인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]
+2026-12-24T17:16:04 systemd: kiwoom.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-24T17:16:04 systemd: kiwoom.service: Failed with result 'exit-code'.
+2026-12-24T17:16:34 systemd: kiwoom.service: Scheduled restart job, restart counter is at 347.
+2026-12-24T17:16:34 systemd: Stopped Kiwoom auction collector.
+2026-12-24T17:16:34 systemd: Started Kiwoom auction collector.
+2026-12-24T17:16:34 python3: [stop] token fail 200 인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]
+2026-12-24T17:16:34 systemd: kiwoom.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-24T17:16:34 systemd: kiwoom.service: Failed with result 'exit-code'.
+2026-12-24T17:17:04 systemd: kiwoom.service: Scheduled restart job, restart counter is at 348.
+2026-12-24T17:17:04 systemd: Stopped Kiwoom auction collector.
+2026-12-24T17:17:04 systemd: Started Kiwoom auction collector.
+2026-12-24T17:17:05 python3: [stop] token fail 200 인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]
+2026-12-24T17:17:05 systemd: kiwoom.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-24T17:17:05 systemd: kiwoom.service: Failed with result 'exit-code'.
+2026-12-24T17:17:18 systemd: Stopped Kiwoom auction collector.
+2026-12-24T17:17:18 systemd: Started Kiwoom auction collector.
+2026-12-24T17:17:19 python3: [stop] token fail 200 인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]
+2026-12-24T17:17:19 systemd: kiwoom.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-24T17:17:19 systemd: kiwoom.service: Failed with result 'exit-code'.
+2026-12-24T17:17:49 systemd: kiwoom.service: Scheduled restart job, restart counter is at 1.
+2026-12-24T17:17:49 systemd: Stopped Kiwoom auction collector.
+2026-12-24T17:17:49 systemd: Started Kiwoom auction collector.
+2026-12-24T17:17:49 python3: [stop] token fail 200 인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]
+2026-12-24T17:17:49 systemd: kiwoom.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-24T17:17:49 systemd: kiwoom.service: Failed with result 'exit-code'.
+=== log collect ===
+12-01 15:33:09 [close] done rows=1798 valid=1798 fail=0 -> auction/20261201.jsonl
+12-02 14:01:39 === collector start === https://mockapi.kiwoom.com 58 codes
+12-02 15:15:00 [close] window start (~15:33)
+12-02 15:33:01 [close] done rows=6264 valid=6264 fail=0 -> auction/20261202.jsonl
+12-03 14:01:42 === collector start === https://mockapi.kiwoom.com 58 codes
+12-03 15:16:26 [close] window start (~15:33)
+12-03 15:33:07 [close] done rows=5800 valid=5800 fail=0 -> auction/20261203.jsonl
+12-04 14:01:36 === collector start === https://mockapi.kiwoom.com 58 codes
+12-04 15:15:13 [close] window start (~15:33)
+12-04 15:33:04 [close] done rows=6206 valid=6206 fail=0 -> auction/20261204.jsonl
+12-07 14:01:39 === collector start === https://mockapi.kiwoom.com 58 codes
+12-07 15:18:39 [close] window start (~15:33)
+12-07 15:33:03 [close] done rows=4988 valid=4988 fail=0 -> auction/20261207.jsonl
+12-08 14:01:40 === collector start === https://mockapi.kiwoom.com 58 codes
+12-08 15:27:10 [close] window start (~15:33)
+12-08 15:33:06 [close] done rows=2030 valid=2030 fail=0 -> auction/20261208.jsonl
+12-09 14:01:40 === collector start === https://mockapi.kiwoom.com 58 codes
+12-09 15:15:09 [close] window start (~15:33)
+12-09 15:33:00 [close] done rows=6206 valid=6206 fail=0 -> auction/20261209.jsonl
+12-10 14:02:06 === collector start === https://mockapi.kiwoom.com 58 codes
+12-10 15:15:17 [close] window start (~15:33)
+12-10 15:33:08 [close] done rows=6206 valid=6206 fail=0 -> auction/20261210.jsonl
+12-11 14:02:18 === collector start === https://mockapi.kiwoom.com 58 codes
+12-11 15:15:15 [close] window start (~15:33)
+12-11 15:33:06 [close] done rows=6206 valid=6206 fail=0 -> auction/20261211.jsonl
+12-14 14:01:38 === collector start === https://mockapi.kiwoom.com 58 codes
+12-14 15:15:11 [close] window start (~15:33)
+12-14 15:33:02 [close] done rows=6206 valid=6206 fail=0 -> auction/20261214.jsonl
+12-15 14:24:42 === collector start === https://mockapi.kiwoom.com 58 codes
+12-15 15:15:10 [close] window start (~15:33)
+12-15 15:33:01 [close] done rows=6206 valid=6206 fail=0 -> auction/20261215.jsonl
+12-16 14:01:37 === collector start === https://mockapi.kiwoom.com 58 codes
+12-16 15:15:18 [close] window start (~15:33)
+12-16 15:33:09 [close] done rows=6206 valid=6206 fail=0 -> auction/20261216.jsonl
+12-17 14:01:37 === collector start === https://mockapi.kiwoom.com 58 codes
+12-17 15:15:07 [close] window start (~15:33)
+12-17 15:33:08 [close] done rows=6264 valid=6264 fail=0 -> auction/20261217.jsonl
+12-18 14:04:24 === collector start === https://mockapi.kiwoom.com 58 codes
+12-18 15:15:11 [close] window start (~15:33)
+12-18 15:33:02 [close] done rows=6206 valid=6206 fail=0 -> auction/20261218.jsonl
+=== log kernel ===
+2026-12-24T14:39:01 kernel: oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/dnf-makecache.service,task=dnf,pid=#,uid=0
+2026-12-24T14:39:01 kernel: Out of memory: Killed process # (dnf) total-vm:#kB, anon-rss:#kB, file-rss:#kB, shmem-rss:0kB, UID:0 pgtables:#kB oom_score_adj:0
+2026-12-24T14:39:01 kernel: oom_reaper: reaped process # (dnf), now anon-rss:84kB, file-rss:160kB, shmem-rss:0kB
+2026-12-24T16:25:40 kernel: runcommand invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+2026-12-24T16:25:40 kernel:  oom_kill_process.cold+0x8/0x83
+2026-12-24T16:25:40 kernel: [  pid  ]   uid  tgid total_vm      rss rss_anon rss_file rss_shmem pgtables_bytes swapents oom_score_adj name
+2026-12-24T16:25:40 kernel: oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/dnf-makecache.service,task=dnf,pid=#,uid=0
+2026-12-24T16:25:40 kernel: Out of memory: Killed process # (dnf) total-vm:#kB, anon-rss:#kB, file-rss:#kB, shmem-rss:0kB, UID:0 pgtables:#kB oom_score_adj:0
+=== log order ===
+09:45:02 sell #A0 q=1 -> 0 모의투자 매도주문완료
+09:45:05 sell # q=1 -> 0 모의투자 매도주문완료
+09:45:07 sell #A0 q=1 -> 0 모의투자 매도주문완료
+09:48:03 fills_exit rows=3 rc=0
+15:28:17 buy # uv=# qty=1 -> 0 #
+15:28:19 buy # uv=# qty=1 -> 0 #
+15:28:21 buy # uv=# qty=1 -> 0 #
+15:28:24 buy # uv=# qty=1 -> 0 #
+15:28:26 buy #R0 uv=# qty=2 -> 0 #
+15:28:28 buy # uv=# qty=1 -> 0 #
+15:28:31 buy #A0 uv=# qty=1 -> 0 #
+15:28:33 buy # uv=# qty=1 -> 0 #
+15:33:03 fills_entry rows=3 rc=0
+09:45:02 nothing held
+09:48:02 fills_exit rows=0 rc=0
+15:28:16 buy # uv=# qty=2 -> 0 #
+15:28:19 buy # uv=# qty=1 -> 0 #
+15:28:21 buy # uv=# qty=1 -> 0 #
+15:28:23 buy #F0 uv=# qty=1 -> 0 #
+15:28:26 buy # uv=# qty=3 -> 0 #
+15:28:28 buy # uv=# qty=1 -> 0 #
+15:28:30 buy # uv=# qty=1 -> 0 #
+15:28:33 buy # uv=# qty=1 -> 0 #
+15:33:02 fills_entry rows=0 rc=0
+09:45:02 nothing held
+[stop] token fail 200 {'return_msg': '인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]', 'return_code': 3}
+15:28:16 no snapshots
+[stop] token fail 200 {'return_msg': '인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]', 'return_code': 3}
+09:45:02 nothing held
+[stop] token fail 200 {'return_msg': '인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]', 'return_code': 3}
+15:28:16 no snapshots
+[stop] token fail 200 {'return_msg': '인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]', 'return_code': 3}
+09:45:02 nothing held
+[stop] token fail 200 {'return_msg': '인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]', 'return_code': 3}
+15:28:16 no snapshots
+[stop] token fail 200 {'return_msg': '인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]', 'return_code': 3}
+09:45:02 nothing held
+[stop] token fail 200 {'return_msg': '인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]', 'return_code': 3}
+15:28:16 no snapshots
+[stop] token fail 200 {'return_msg': '인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]', 'return_code': 3}
